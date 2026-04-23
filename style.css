@@ -1,0 +1,22 @@
+.section {
+  display: none;
+  margin-top: 20px;
+}
+
+.seat {
+  display: inline-block;
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.booked {
+  background: red;
+  color: white;
+}
+
+.free {
+  background: green;
+  color: white;
+}
